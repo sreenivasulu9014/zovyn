@@ -88,7 +88,7 @@
     "experience": "Fresher",
     "salary": "₹32,670 - ₹1,01,970 (State Teacher Pay Scale)",
     "ageLimit": "18 - 44 Years (5 years relaxation for SC/ST/BC)",
-    "status": "published",
+    "status": "closed",
     "verification": {
       "verified": true,
       "verifiedAt": "2026-10-21T08:00:00Z",
@@ -900,7 +900,7 @@
     "experience": "Fresher",
     "salary": "₹56,100 - ₹2,50,000 (Pay Level 10 to Cabinet Secretary)",
     "ageLimit": "21 - 32 Years (OBC: 35, SC/ST: 37)",
-    "status": "published",
+    "status": "closed",
     "verification": {
       "verified": true,
       "verifiedAt": "2026-10-14T07:15:00Z",
@@ -1105,7 +1105,7 @@
     "experience": "Fresher",
     "salary": "₹25,500 - ₹81,100 (S-8 Pay Matrix) + HRA & DA",
     "ageLimit": "19 - 38 Years (Backward Classes: 43 Years)",
-    "status": "published",
+    "status": "closed",
     "verification": {
       "verified": true,
       "verifiedAt": "2026-10-19T08:00:00Z",
